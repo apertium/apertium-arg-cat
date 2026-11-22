@@ -24724,5 +24724,10 @@
 <e r="LR"><p><l>Zúrich<s n="np"/><s n="loc"/></l><r>Zúric<s n="np"/><s n="top"/><s n="m"/><s n="sg"/></r></p></e>
 <e r="LR"><p><l>l'Ènova<s n="np"/><s n="top"/><s n="f"/><s n="sg"/></l><r>l'Énova<s n="np"/><s n="top"/><s n="f"/><s n="sg"/></r></p></e>
 <e r="RL"><p><l>docientos<s n="num"/><s n="m"/><s n="sp"/></l><r>dos-cents<s n="num"/><s n="mf"/><s n="sp"/></r></p></e>
+
+<e r="LR"><p><l>afocar<s n="vblex"/></l><r>ofegar<s n="vblex"/></r></p></e>
+<e r="LR"><p><l>replecar<s n="vblex"/></l><r>recollir<s n="vblex"/></r></p></e>
+
+<e r="LR"><p><l>batir<s n="vblex"/></l><r>batre<s n="vblex"/></r></p></e>
 </section>
 </dictionary>
