@@ -131,7 +131,10 @@ $(PREFIX2).prob: $(AP_SRC2)/$(LANG2).prob
 $(PREFIX1).rlx.bin: $(AP_SRC1)/apertium-$(LANG1).$(LANG1).rlx
 	cg-comp $< $@
 
-$(PREFIX2).rlx.bin: $(AP_SRC2)/apertium-$(LANG2).$(LANG2).rlx
+$(PREFIX2).merged.rlx: $(AP_SRC2)/apertium-$(LANG2).$(LANG2).rlx $(BASENAME).$(PREFIX2).rlx
+	cat $^ > $@
+
+$(PREFIX2).rlx.bin: $(PREFIX2).merged.rlx
 	cg-comp $< $@
 
 ###############################################################################
@@ -239,11 +242,11 @@ EXTRA_DIST=					\
 		$(BASENAME).$(PREFIX1).lrx	\
 		$(BASENAME).$(PREFIX1).dix	\
 		$(BASENAME).$(PREFIX2).lrx	\
+		$(BASENAME).$(PREFIX2).rlx	\
 		$(BASENAME).$(PREFIX1).t1x	\
 		$(BASENAME).$(PREFIX2).t1x	\
 		modes.xml	\
-		$(PREFIX1).preferences.xml	\
-		$(PREFIX2).preferences.xml
+		$(PREFIX1).preferences.xml
 
 ###############################################################################
 ## Installation
@@ -268,7 +271,7 @@ install-data-local: install-modes
 ## Cleanup
 ###############################################################################
 
-CLEANFILES = $(TARGETS_COMMON)
+CLEANFILES = $(TARGETS_COMMON) $(PREFIX2).merged.rlx
 clean-local:
 	-rm -rf .deps modes
 

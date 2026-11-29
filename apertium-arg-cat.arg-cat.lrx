@@ -21,7 +21,57 @@
   
   
   
-  </rules>
+  
+<rule weight="0.1"><match lemma="adubir" tags="vblex.*"><select lemma="aconseguir"/></match></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="poder"/></match><match lemma="con" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="me" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p1.sg"><select lemma="contenir"/></match><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="me" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p1.sg"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="me" tags="prn.enc.*"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="te" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p2.sg"><select lemma="contenir"/></match><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="te" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p2.sg"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="te" tags="prn.enc.*"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="se" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p3.*"><select lemma="contenir"/></match><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="se" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p3.*"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="se" tags="prn.enc.*"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="nos" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p1.pl"><select lemma="contenir"/></match><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="nos" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p1.pl"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="nos" tags="prn.enc.*"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="tos" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p2.pl"><select lemma="contenir"/></match><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="tos" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p2.pl"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="tos" tags="prn.enc.*"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="poder"/></match><match tags="adv"/><match lemma="con" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="me" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p1.sg"><select lemma="contenir"/></match><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="me" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p1.sg"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="me" tags="prn.enc.*"/><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="te" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p2.sg"><select lemma="contenir"/></match><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="te" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p2.sg"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="te" tags="prn.enc.*"/><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="se" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p3.*"><select lemma="contenir"/></match><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="se" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p3.*"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="se" tags="prn.enc.*"/><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="nos" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p1.pl"><select lemma="contenir"/></match><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="nos" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p1.pl"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="nos" tags="prn.enc.*"/><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="tos" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p2.pl"><select lemma="contenir"/></match><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="tos" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p2.pl"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="tos" tags="prn.enc.*"/><match tags="adv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="poder"/></match><match tags="preadv"/><match lemma="con" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="me" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p1.sg"><select lemma="contenir"/></match><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="me" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p1.sg"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="me" tags="prn.enc.*"/><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="te" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p2.sg"><select lemma="contenir"/></match><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="te" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p2.sg"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="te" tags="prn.enc.*"/><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="se" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p3.*"><select lemma="contenir"/></match><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="se" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p3.*"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="se" tags="prn.enc.*"/><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="nos" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p1.pl"><select lemma="contenir"/></match><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="nos" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p1.pl"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="nos" tags="prn.enc.*"/><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="tos" tags="prn.pro.*"/><match lemma="adubir" tags="vblex.*.p2.pl"><select lemma="contenir"/></match><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="tos" tags="prn.pro.*"/><match lemma="haber" tags="vbhaver.*.p2.pl"/><match lemma="adubir" tags="vblex.pp.*"><select lemma="contenir"/></match><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+<rule weight="1"><match lemma="adubir" tags="vblex.*"><select lemma="contenir"/></match><match lemma="tos" tags="prn.enc.*"/><match tags="preadv"/><match lemma="de" tags="pr"/><match tags="*.inf"/></rule>
+</rules>
 
 <!-- 
 Resources: 

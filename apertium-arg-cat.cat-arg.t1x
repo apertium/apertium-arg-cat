@@ -155,6 +155,13 @@
 
   
 <def-list n="sup_ar_analytic_lemmas">
+<list-item v="aliau"/>
+<list-item v="clasico"/>
+<list-item v="capaz"/>
+<list-item v="trafegau"/>
+<list-item v="afectau"/>
+<list-item v="limitau"/>
+  <list-item v="capín"/>
   <list-item v="accesible"/>
   <list-item v="adverso"/>
   <list-item v="agresivo"/>
@@ -178,7 +185,7 @@
   <list-item v="eterno"/>
   <list-item v="exclusivo"/>
   <list-item v="extremo"/>
-  <list-item v="fluiu"/>
+  <list-item v="fluyiu"/>
   <list-item v="franco"/>
   <list-item v="fresco"/>
   <list-item v="frito"/>
@@ -204,6 +211,7 @@
   <list-item v="áchil"/>
 </def-list>
 <def-list n="sup_ar_positive_mf_lemmas">
+<list-item v="capaz"/>
   <list-item v="accesible"/>
   <list-item v="celebre"/>
   <list-item v="civil"/>
@@ -3270,7 +3278,7 @@
 	    <let>
 	      <clip pos="1" side="tl" part="lem"/>
 	      <get-case-from pos="1">
-		<lit v="el"/>
+		<lit v="o"/>
 	      </get-case-from>
 	    </let>
 	    <let>
@@ -3323,7 +3331,7 @@
 	    <let>
 	      <clip pos="1" side="tl" part="lem"/>
 	      <get-case-from pos="1">
-		<lit v="el"/>
+		<lit v="o"/>
 	      </get-case-from>
 	    </let>
 	    <let>

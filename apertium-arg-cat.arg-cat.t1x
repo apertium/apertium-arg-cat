@@ -60,7 +60,173 @@
     <def-cat n="sent">
       <cat-item tags="sent"/>
     </def-cat>
-  </section-def-cats>
+  
+<def-cat n="a">
+      <cat-item lemma="a" tags="pr"/>
+    </def-cat>
+<def-cat n="adubir_ctx"><cat-item lemma="adubir" tags="vblex.*"/></def-cat>
+<def-cat n="adubir_inf_ctx"><cat-item lemma="adubir" tags="vblex.inf"/></def-cat>
+<def-cat n="adubir_pp_ctx"><cat-item lemma="adubir" tags="vblex.pp.*"/></def-cat>
+<def-cat n="adubir_refenc_ctx"><cat-item lemma="me" tags="prn.enc.*"/><cat-item lemma="te" tags="prn.enc.*"/><cat-item lemma="se" tags="prn.enc.*"/><cat-item lemma="nos" tags="prn.enc.*"/><cat-item lemma="tos" tags="prn.enc.*"/></def-cat>
+<def-cat n="haber">
+      <cat-item lemma="haber" tags="vbhaver.*"/>
+    </def-cat>
+<def-cat n="inf">
+      <cat-item tags="vblex.inf"/>
+      <cat-item tags="vbser.inf"/>
+      <cat-item tags="vbhaver.inf"/>
+      <cat-item tags="vbmod.inf"/>
+    </def-cat>
+<def-cat n="ir">
+      <cat-item lemma="ir" tags="vblex.pri.*"/>
+    </def-cat>
+<def-cat n="prnproref">   	  	  
+      <cat-item lemma="me" tags="prn.pro.p1.mf.sg"/>
+      <cat-item lemma="te" tags="prn.pro.p2.mf.sg"/>
+      <cat-item lemma="se" tags="prn.pro.ref.p3.mf.sp"/>
+      <cat-item lemma="se" tags="prn.pro.ref.p3.mf.sg"/>
+      <cat-item lemma="se" tags="prn.pro.ref.p3.mf.pl"/>
+      <cat-item lemma="nos" tags="prn.pro.p1.mf.pl"/>
+      <cat-item lemma="tos" tags="prn.pro.p2.mf.pl"/>
+    </def-cat>
+
+<def-cat n="malas_que_adj">
+  <cat-item tags="adj.f.pl" lemma="malo"/>
+</def-cat>
+
+<def-cat n="malas_que_que">
+  <cat-item tags="cnjsub" lemma="que"/>
+</def-cat>
+
+<def-cat n="malas_que_prefix">
+  <cat-item tags="prn.pro.*"/>
+  <cat-item tags="prn.tn.*"/>
+  <cat-item tags="adv"/>
+  <cat-item tags="preadv"/>
+</def-cat>
+
+<def-cat n="malas_que_finite">
+  <cat-item tags="vblex.pri.*"/>
+  <cat-item tags="vblex.pii.*"/>
+  <cat-item tags="vblex.ifi.*"/>
+  <cat-item tags="vblex.fti.*"/>
+  <cat-item tags="vblex.cni.*"/>
+  <cat-item tags="vblex.prs.*"/>
+  <cat-item tags="vblex.pis.*"/>
+  <cat-item tags="vbser.pri.*"/>
+  <cat-item tags="vbser.pii.*"/>
+  <cat-item tags="vbser.ifi.*"/>
+  <cat-item tags="vbser.fti.*"/>
+  <cat-item tags="vbser.cni.*"/>
+  <cat-item tags="vbser.prs.*"/>
+  <cat-item tags="vbser.pis.*"/>
+  <cat-item tags="vbmod.pri.*"/>
+  <cat-item tags="vbmod.pii.*"/>
+  <cat-item tags="vbmod.ifi.*"/>
+  <cat-item tags="vbmod.fti.*"/>
+  <cat-item tags="vbmod.cni.*"/>
+  <cat-item tags="vbmod.prs.*"/>
+  <cat-item tags="vbmod.pis.*"/>
+  <cat-item tags="vbhaver.pri.*"/>
+  <cat-item tags="vbhaver.pii.*"/>
+  <cat-item tags="vbhaver.ifi.*"/>
+  <cat-item tags="vbhaver.fti.*"/>
+  <cat-item tags="vbhaver.cni.*"/>
+  <cat-item tags="vbhaver.prs.*"/>
+  <cat-item tags="vbhaver.pis.*"/>
+  <cat-item tags="vaux.pri.*"/>
+  <cat-item tags="vaux.pii.*"/>
+  <cat-item tags="vaux.ifi.*"/>
+  <cat-item tags="vaux.fti.*"/>
+  <cat-item tags="vaux.cni.*"/>
+  <cat-item tags="vaux.prs.*"/>
+  <cat-item tags="vaux.pis.*"/>
+</def-cat>
+
+<def-cat n="malas_que_degree">
+  <cat-item tags="adv" lemma="mas"/>
+  <cat-item tags="preadv" lemma="mas"/>
+  <cat-item tags="adj.*" lemma="mas"/>
+  <cat-item tags="adv" lemma="menos"/>
+  <cat-item tags="preadv" lemma="menos"/>
+  <cat-item tags="adj.*" lemma="menos"/>
+  <cat-item tags="adv" lemma="muito"/>
+  <cat-item tags="preadv" lemma="muito"/>
+  <cat-item tags="adj.*" lemma="muito"/>
+  <cat-item tags="adv" lemma="muit"/>
+  <cat-item tags="preadv" lemma="muit"/>
+  <cat-item tags="adj.*" lemma="muit"/>
+  <cat-item tags="adv" lemma="bien"/>
+  <cat-item tags="preadv" lemma="bien"/>
+  <cat-item tags="adj.*" lemma="bien"/>
+  <cat-item tags="adv" lemma="poco"/>
+  <cat-item tags="preadv" lemma="poco"/>
+  <cat-item tags="adj.*" lemma="poco"/>
+  <cat-item tags="adv" lemma="poc"/>
+  <cat-item tags="preadv" lemma="poc"/>
+  <cat-item tags="adj.*" lemma="poc"/>
+  <cat-item tags="adv" lemma="poquet"/>
+  <cat-item tags="preadv" lemma="poquet"/>
+  <cat-item tags="adj.*" lemma="poquet"/>
+  <cat-item tags="adv" lemma="abondo"/>
+  <cat-item tags="preadv" lemma="abondo"/>
+  <cat-item tags="adj.*" lemma="abondo"/>
+  <cat-item tags="adv" lemma="tan"/>
+  <cat-item tags="preadv" lemma="tan"/>
+  <cat-item tags="adj.*" lemma="tan"/>
+  <cat-item tags="adv" lemma="tanto"/>
+  <cat-item tags="preadv" lemma="tanto"/>
+  <cat-item tags="adj.*" lemma="tanto"/>
+  <cat-item tags="adv" lemma="pro"/>
+  <cat-item tags="preadv" lemma="pro"/>
+  <cat-item tags="adj.*" lemma="pro"/>
+  <cat-item tags="adv" lemma="prou"/>
+  <cat-item tags="preadv" lemma="prou"/>
+  <cat-item tags="adj.*" lemma="prou"/>
+  <cat-item tags="adv" lemma="bastant"/>
+  <cat-item tags="preadv" lemma="bastant"/>
+  <cat-item tags="adj.*" lemma="bastant"/>
+  <cat-item tags="prn.*" lemma="qué"/>
+  <cat-item tags="det.*" lemma="qué"/>
+  <cat-item tags="cnjsub" lemma="que"/>
+</def-cat>
+
+<def-cat n="malas_que_literal_link">
+  <cat-item tags="cnjcoo"/>
+  <cat-item tags="cnjcoo.*"/>
+  <cat-item tags="pr"/>
+</def-cat>
+
+<def-cat n="malas_que_np">
+  <cat-item tags="np.*"/>
+</def-cat>
+
+<def-cat n="malas_que_noun">
+  <cat-item tags="n.f.pl"/>
+  <cat-item tags="n.mf.pl"/>
+  <cat-item tags="n.f.sp"/>
+  <cat-item tags="n.mf.sp"/>
+</def-cat>
+
+<def-cat n="malas_que_nonagree_noun">
+  <cat-item tags="n.m.sg"/>
+  <cat-item tags="n.m.pl"/>
+  <cat-item tags="n.m.sp"/>
+  <cat-item tags="n.f.sg"/>
+  <cat-item tags="n.mf.sg"/>
+</def-cat>
+
+<def-cat n="malas_que_copula">
+  <cat-item tags="vbser.*.*.pl" lemma="ser"/>
+  <cat-item tags="vbser.*.*.pl" lemma="estar"/>
+  <cat-item tags="vbhaver.*" lemma="haber"/>
+  <cat-item tags="vblex.*" lemma="bi ha"/>
+  <cat-item tags="vblex.*" lemma="bi hai"/>
+  <cat-item tags="vblex.*" lemma="i ha"/>
+  <cat-item tags="vblex.*" lemma="i hai"/>
+</def-cat>
+
+</section-def-cats>
 
   <section-def-attrs>
 
@@ -140,7 +306,13 @@
       </def-attr>
 
 
-  </section-def-attrs>
+  <def-attr n="malas_que_prefix_pos">
+  <attr-item tags="prn"/>
+  <attr-item tags="adv"/>
+  <attr-item tags="preadv"/>
+</def-attr>
+
+</section-def-attrs>
 
   <section-def-vars>
     <def-var n="numero"/>
@@ -161,10 +333,61 @@
     <def-var n="temp"/>
 
   <def-var n="sup_positive_gen"/>
+<def-var n="malas_que_text_head"/><def-var n="malas_que_text_tail"/>
 </section-def-vars>
 
   <section-def-lists>
     <def-list n="sup_analytic">
+<list-item v="babau&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="babau&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="babau&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="babau&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="sonso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="sonso&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="sonso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="sonso&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="compost&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="compost&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="compost&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="compost&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="germà&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="germà&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="germà&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="germà&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="músic&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="músic&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="músic&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="músic&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="simple&lt;adj&gt;&lt;sup&gt;&lt;mf&gt;&lt;pl&gt;"/>
+<list-item v="simple&lt;adj&gt;&lt;sup&gt;&lt;mf&gt;&lt;sg&gt;"/>
+<list-item v="canviari&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="canviari&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="canviari&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="canviari&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="daurat&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="daurat&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="daurat&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="daurat&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="equatorià&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="equatorià&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="equatorià&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="equatorià&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="uterí&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="uterí&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="uterí&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="uterí&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+<list-item v="veneçolà&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="veneçolà&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="veneçolà&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="veneçolà&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+      <list-item v="dispost&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+      <list-item v="dispost&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+      <list-item v="dispost&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+      <list-item v="dispost&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+      <list-item v="arrogant&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+      <list-item v="arrogant&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+      <list-item v="arrogant&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+      <list-item v="arrogant&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
       <list-item v="aclarit&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
       <list-item v="aclarit&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
       <list-item v="aclarit&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
@@ -295,6 +518,11 @@
       <list-item v="absent&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
 </def-list>
     <def-list n="sup_positive_mf">
+<list-item v="simple&lt;adj&gt;&lt;sup&gt;&lt;mf&gt;&lt;pl&gt;"/>
+      <list-item v="arrogant&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+      <list-item v="arrogant&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+      <list-item v="arrogant&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+      <list-item v="arrogant&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
       <list-item v="campestre&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
       <list-item v="campestre&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
       <list-item v="campestre&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
@@ -2347,9 +2575,1962 @@
         </otherwise>
       </choose>
     </def-macro>
-  </section-def-macros>
+  
+<def-macro n="f_adubir_head" npar="2"><modify-case><clip pos="1" side="tl" part="lemh"/><case-of pos="2" side="sl" part="lemh"/></modify-case><!--Para traducir el pretérito indefinido por la forma perifrástica (dije - vaig dir) y enviar el verbo. Debe ponerse en todas las reglas en las que aparezca un verbo vblex, vbmod o vbser -->
+    <choose>
+      <when>
+        <test>
+          <equal><clip pos="1" side="sl" part="temps"/><lit-tag v="ifi"/></equal>
+        </test>
+        <out>
+          <lu>
+            <get-case-from pos="2"><lit v="anar"/></get-case-from>
+            <lit-tag v="vaux"/>
+            <clip pos="1" side="sl" part="persona"/>
+            <clip pos="1" side="sl" part="nbr"/>
+          </lu>
+          <b/>
+        </out>
+        <choose>
+          <when>
+            <test><equal><case-of pos="2" side="sl" part="lemh"/><lit v="Aa"/></equal></test>
+            <modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case>
+          </when>
+        </choose>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <lit-tag v="inf"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </when>
+      <otherwise>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="tags"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </otherwise>
+    </choose>
+</def-macro>
+<def-macro n="f_adubir_inf_enc2" npar="2"><out>
+            <mlu>
+              <lu>
+                <clip pos="1" side="tl" part="lemh"/>
+                <clip pos="1" side="tl" part="tags"/>
+              </lu>
+              <lu>
+                <clip pos="2" side="tl" part="lem"/>
+                <clip pos="2" side="tl" part="tags"/>
+                <clip pos="1" side="tl" part="lemq"/>
+              </lu>
+            </mlu>
+          </out>
+      </def-macro>
+<def-macro n="f_adubir_inf_enc3" npar="3"><out>
+            <mlu>
+              <lu>
+                <clip pos="1" side="tl" part="lemh"/>
+                <clip pos="1" side="tl" part="tags"/>
+              </lu>
+              <lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="tags"/>
+              </lu>
+              <lu>
+                <clip pos="3" side="tl" part="lem"/>
+                <clip pos="3" side="tl" part="tags"/>
+                <clip pos="1" side="tl" part="lemq"/>
+              </lu>
+            </mlu>
+          </out>
+      </def-macro>
+<def-macro n="malas_que_out_prefix" npar="1">
+  <choose>
+    <when>
+      <test>
+        <equal>
+          <clip pos="1" side="sl" part="malas_que_prefix_pos"/>
+          <lit-tag v="prn"/>
+        </equal>
+      </test>
+      <call-macro n="f_concord1">
+        <with-param pos="1"/>
+      </call-macro>
+    </when>
+  </choose>
+  <out>
+    <lu>
+      <clip pos="1" side="tl" part="whole"/>
+    </lu>
+  </out>
+</def-macro>
+
+<def-macro n="malas_que_out_conjunction" npar="2">
+  <let>
+    <var n="malas_que_text_head"/>
+    <lit v="tan bon"/>
+  </let>
+  <let>
+    <var n="malas_que_text_tail"/>
+    <lit v="punt"/>
+  </let>
+  <choose>
+    <when>
+      <test>
+        <equal>
+          <case-of pos="1" side="sl" part="lemh"/>
+          <lit v="AA"/>
+        </equal>
+      </test>
+      <let>
+        <var n="malas_que_text_head"/>
+        <lit v="TAN BON"/>
+      </let>
+      <let>
+        <var n="malas_que_text_tail"/>
+        <lit v="PUNT"/>
+      </let>
+    </when>
+    <when>
+      <test>
+        <equal>
+          <case-of pos="1" side="sl" part="lemh"/>
+          <lit v="Aa"/>
+        </equal>
+      </test>
+      <let>
+        <var n="malas_que_text_head"/>
+        <lit v="Tan bon"/>
+      </let>
+    </when>
+  </choose>
+  <out>
+    <var n="malas_que_text_head"/>
+    <b pos="1"/>
+    <var n="malas_que_text_tail"/>
+    <b pos="2"/>
+  </out>
+</def-macro>
+
+<def-macro n="malas_que_out_adjective" npar="1"><call-macro n="f_concord1">
+          <with-param pos="1"/>
+        </call-macro>
+        <choose><when><test><in caseless="yes"><clip pos="1" side="tl" part="whole"/><list n="sup_analytic"/></in></test><call-macro n="f_out_adj_sup"><with-param pos="1"/></call-macro></when><otherwise><out>
+            <lu>
+              <clip pos="1" side="tl" part="lemh"/>
+              <clip pos="1" side="tl" part="tags"/>
+              <clip pos="1" side="tl" part="lemq"/>
+            </lu>
+        </out></otherwise></choose>
+      </def-macro>
+
+</section-def-macros>
 
   <section-rules>
+<rule comment="Literal degree/copula + malas;do not read a temporal conjunction">
+  <pattern>
+    <pattern-item n="malas_que_degree"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+  </pattern>
+  <action>
+    <out>
+      <lu>
+        <clip pos="1" side="tl" part="whole"/>
+      </lu>
+      <b pos="1"/>
+    </out>
+    <call-macro n="malas_que_out_adjective">
+      <with-param pos="2"/>
+    </call-macro>
+    <out>
+      <b pos="2"/>
+      <lu>
+        <clip pos="3" side="tl" part="whole"/>
+      </lu>
+    </out>
+  </action>
+</rule>
+
+<rule comment="Literal degree/copula + malas;do not read a temporal conjunction">
+  <pattern>
+    <pattern-item n="malas_que_copula"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+  </pattern>
+  <action>
+    <call-macro n="f_pretind1">
+      <with-param pos="1"/>
+    </call-macro>
+    <out>
+      <b pos="1"/>
+    </out>
+    <call-macro n="malas_que_out_adjective">
+      <with-param pos="2"/>
+    </call-macro>
+    <out>
+      <b pos="2"/>
+      <lu>
+        <clip pos="3" side="tl" part="whole"/>
+      </lu>
+    </out>
+  </action>
+</rule>
+
+<rule comment="Literal degree/copula + malas;do not read a temporal conjunction">
+  <pattern>
+    <pattern-item n="malas_que_literal_link"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+  </pattern>
+  <action>
+    <out>
+      <lu>
+        <clip pos="1" side="tl" part="whole"/>
+      </lu>
+      <b pos="1"/>
+    </out>
+    <call-macro n="malas_que_out_adjective">
+      <with-param pos="2"/>
+    </call-macro>
+    <out>
+      <b pos="2"/>
+      <lu>
+        <clip pos="3" side="tl" part="whole"/>
+      </lu>
+    </out>
+  </action>
+</rule>
+
+<rule comment="Literal nominal group ending in malas;preserve existing nominal transfer">
+  <pattern>
+    <pattern-item n="det"/>
+    <pattern-item n="malas_que_noun"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+  </pattern>
+  <action><call-macro n="f_concord2">
+	  <with-param pos="2"/>
+	  <with-param pos="1"/>
+	</call-macro>     
+	<out>     
+	  <lu>
+	    <clip pos="1" side="tl" part="whole"/>
+	  </lu>
+	  <b pos="1"/> 
+	  <lu>
+	    <clip pos="2" side="tl" part="lemh"/>
+	    <clip pos="2" side="tl" part="a_nom"/>
+	    <clip pos="2" side="tl" part="gen"/>
+	    <clip pos="2" side="tl" part="nbr"/>
+	    <clip pos="2" side="tl" part="lemq"/> 
+	  </lu>  
+	</out>
+      <out><b pos="2"/></out><call-macro n="malas_que_out_adjective"><with-param pos="3"/></call-macro><out><b pos="3"/><lu><clip pos="4" side="tl" part="whole"/></lu></out></action>
+</rule>
+
+<rule comment="Literal nominal group ending in malas;preserve existing nominal transfer">
+  <pattern>
+    <pattern-item n="det"/>
+    <pattern-item n="adv"/>
+    <pattern-item n="malas_que_noun"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+  </pattern>
+  <action><call-macro n="f_concord2">
+	  <with-param pos="3"/>
+	  <with-param pos="1"/>
+	</call-macro>     
+	<out>   
+	  <lu>
+	    <clip pos="1" side="tl" part="whole"/>
+	  </lu>
+	  <b pos="1"/>
+	  <lu>
+	    <clip pos="2" side="tl" part="whole"/>
+	  </lu>
+	  <b pos="2"/>
+	  <lu>
+	    <clip pos="3" side="tl" part="lemh"/>
+	    <clip pos="3" side="tl" part="a_nom"/>
+	    <clip pos="3" side="tl" part="gen"/>
+	    <clip pos="3" side="tl" part="nbr"/>
+	    <clip pos="3" side="tl" part="lemq"/> 
+	  </lu>  
+	</out>
+      <out><b pos="3"/></out><call-macro n="malas_que_out_adjective"><with-param pos="4"/></call-macro><out><b pos="4"/><lu><clip pos="5" side="tl" part="whole"/></lu></out></action>
+</rule>
+
+<rule comment="Literal nominal group ending in malas;preserve existing nominal transfer">
+  <pattern>
+    <pattern-item n="num"/>
+    <pattern-item n="adjec"/>
+    <pattern-item n="malas_que_noun"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+  </pattern>
+  <action><call-macro n="f_concord3">
+	  <with-param pos="3"/>
+	  <with-param pos="2"/>
+	  <with-param pos="1"/>
+	</call-macro> 
+	<out>     
+	  <lu>
+	    <clip pos="1" side="tl" part="whole"/>
+	  </lu>
+	  <b pos="1"/>
+	  </out>
+        <call-macro n="f_out_adj_sup"><with-param pos="2"/></call-macro>
+        <out>
+	  <b pos="2"/>
+	  <lu>
+	    <clip pos="3" side="tl" part="lemh"/>
+	    <clip pos="3" side="tl" part="a_nom"/>
+	    <clip pos="3" side="tl" part="gen"/>
+	    <clip pos="3" side="tl" part="nbr"/>
+	    <clip pos="3" side="tl" part="lemq"/> 
+	  </lu>
+	</out>
+      <out><b pos="3"/></out><call-macro n="malas_que_out_adjective"><with-param pos="4"/></call-macro><out><b pos="4"/><lu><clip pos="5" side="tl" part="whole"/></lu></out></action>
+</rule>
+
+<rule comment="Literal nominal group ending in malas;preserve existing nominal transfer">
+  <pattern>
+    <pattern-item n="det"/>
+    <pattern-item n="num"/>
+    <pattern-item n="malas_que_noun"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+  </pattern>
+  <action><call-macro n="f_concord3">
+	  <with-param pos="3"/>
+	  <with-param pos="2"/>
+	  <with-param pos="1"/>
+	</call-macro>  
+	<choose>
+	  <when>
+	    <test>
+	      <equal caseless="yes">
+		<clip pos="1" side="sl" part="lem"/>
+		<lit v="tot"/>
+	      </equal>
+	    </test>
+	    <let>
+	      <clip pos="1" side="tl" part="lem"/>
+	      <get-case-from pos="1">
+		<lit v="el"/>
+	      </get-case-from>
+	    </let>
+	    <let>
+	      <clip pos="1" side="tl" part="a_det"/>
+	      <lit-tag v="det.def"/>
+	    </let>
+	  </when>
+	</choose>
+	<out>     
+	  <lu>
+	    <clip pos="1" side="tl" part="whole"/>
+	  </lu>
+	  <b pos="1"/>
+	  
+	  <lu>
+	    <clip pos="2" side="tl" part="whole"/>
+	  </lu>  
+	  <b pos="2"/>
+	  <lu>
+	    <clip pos="3" side="tl" part="lemh"/>
+	    <clip pos="3" side="tl" part="a_nom"/>
+	    <clip pos="3" side="tl" part="gen"/>
+	    <clip pos="3" side="tl" part="nbr"/>
+	    <clip pos="3" side="tl" part="lemq"/> 
+	  </lu>
+	</out>
+      <out><b pos="3"/></out><call-macro n="malas_que_out_adjective"><with-param pos="4"/></call-macro><out><b pos="4"/><lu><clip pos="5" side="tl" part="whole"/></lu></out></action>
+</rule>
+
+<rule comment="Temporal malas que + verbal clause → tan bon punt;word-by-word analysis">
+  <pattern>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action>
+    <call-macro n="malas_que_out_conjunction">
+      <with-param pos="1"/>
+      <with-param pos="2"/>
+    </call-macro>
+    <call-macro n="f_pretind1">
+      <with-param pos="3"/>
+    </call-macro>
+  </action>
+</rule>
+
+<rule comment="Temporal malas que after a noun without adjective agreement">
+  <pattern>
+    <pattern-item n="malas_que_nonagree_noun"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action><call-macro n="f_concord1">
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+            <lu>
+              <clip pos="1" side="tl" part="lemh"/>
+              <clip pos="1" side="tl" part="tags"/>
+              <clip pos="1" side="tl" part="lemq"/>
+            </lu>
+        </out>
+      <out><b pos="1"/></out><call-macro n="malas_que_out_conjunction"><with-param pos="2"/><with-param pos="3"/></call-macro><call-macro n="f_pretind1"><with-param pos="4"/></call-macro></action>
+</rule>
+
+<rule comment="Temporal malas que + verbal clause → tan bon punt;word-by-word analysis">
+  <pattern>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action>
+    <call-macro n="malas_que_out_conjunction">
+      <with-param pos="1"/>
+      <with-param pos="2"/>
+    </call-macro>
+    <call-macro n="malas_que_out_prefix">
+      <with-param pos="3"/>
+    </call-macro>
+    <out>
+      <b pos="3"/>
+    </out>
+    <call-macro n="f_pretind1">
+      <with-param pos="4"/>
+    </call-macro>
+  </action>
+</rule>
+
+<rule comment="Temporal malas que after a noun without adjective agreement">
+  <pattern>
+    <pattern-item n="malas_que_nonagree_noun"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action><call-macro n="f_concord1">
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+            <lu>
+              <clip pos="1" side="tl" part="lemh"/>
+              <clip pos="1" side="tl" part="tags"/>
+              <clip pos="1" side="tl" part="lemq"/>
+            </lu>
+        </out>
+      <out><b pos="1"/></out><call-macro n="malas_que_out_conjunction"><with-param pos="2"/><with-param pos="3"/></call-macro><call-macro n="malas_que_out_prefix"><with-param pos="4"/></call-macro><out><b pos="4"/></out><call-macro n="f_pretind1"><with-param pos="5"/></call-macro></action>
+</rule>
+
+<rule comment="Temporal malas que + verbal clause → tan bon punt;word-by-word analysis">
+  <pattern>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action>
+    <call-macro n="malas_que_out_conjunction">
+      <with-param pos="1"/>
+      <with-param pos="2"/>
+    </call-macro>
+    <call-macro n="malas_que_out_prefix">
+      <with-param pos="3"/>
+    </call-macro>
+    <out>
+      <b pos="3"/>
+    </out>
+    <call-macro n="malas_que_out_prefix">
+      <with-param pos="4"/>
+    </call-macro>
+    <out>
+      <b pos="4"/>
+    </out>
+    <call-macro n="f_pretind1">
+      <with-param pos="5"/>
+    </call-macro>
+  </action>
+</rule>
+
+<rule comment="Temporal malas que after a noun without adjective agreement">
+  <pattern>
+    <pattern-item n="malas_que_nonagree_noun"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action><call-macro n="f_concord1">
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+            <lu>
+              <clip pos="1" side="tl" part="lemh"/>
+              <clip pos="1" side="tl" part="tags"/>
+              <clip pos="1" side="tl" part="lemq"/>
+            </lu>
+        </out>
+      <out><b pos="1"/></out><call-macro n="malas_que_out_conjunction"><with-param pos="2"/><with-param pos="3"/></call-macro><call-macro n="malas_que_out_prefix"><with-param pos="4"/></call-macro><out><b pos="4"/></out><call-macro n="malas_que_out_prefix"><with-param pos="5"/></call-macro><out><b pos="5"/></out><call-macro n="f_pretind1"><with-param pos="6"/></call-macro></action>
+</rule>
+
+<rule comment="Temporal malas que + verbal clause → tan bon punt;word-by-word analysis">
+  <pattern>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action>
+    <call-macro n="malas_que_out_conjunction">
+      <with-param pos="1"/>
+      <with-param pos="2"/>
+    </call-macro>
+    <call-macro n="malas_que_out_prefix">
+      <with-param pos="3"/>
+    </call-macro>
+    <out>
+      <b pos="3"/>
+    </out>
+    <call-macro n="malas_que_out_prefix">
+      <with-param pos="4"/>
+    </call-macro>
+    <out>
+      <b pos="4"/>
+    </out>
+    <call-macro n="malas_que_out_prefix">
+      <with-param pos="5"/>
+    </call-macro>
+    <out>
+      <b pos="5"/>
+    </out>
+    <call-macro n="f_pretind1">
+      <with-param pos="6"/>
+    </call-macro>
+  </action>
+</rule>
+
+<rule comment="Temporal malas que after a noun without adjective agreement">
+  <pattern>
+    <pattern-item n="malas_que_nonagree_noun"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action><call-macro n="f_concord1">
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+            <lu>
+              <clip pos="1" side="tl" part="lemh"/>
+              <clip pos="1" side="tl" part="tags"/>
+              <clip pos="1" side="tl" part="lemq"/>
+            </lu>
+        </out>
+      <out><b pos="1"/></out><call-macro n="malas_que_out_conjunction"><with-param pos="2"/><with-param pos="3"/></call-macro><call-macro n="malas_que_out_prefix"><with-param pos="4"/></call-macro><out><b pos="4"/></out><call-macro n="malas_que_out_prefix"><with-param pos="5"/></call-macro><out><b pos="5"/></out><call-macro n="malas_que_out_prefix"><with-param pos="6"/></call-macro><out><b pos="6"/></out><call-macro n="f_pretind1"><with-param pos="7"/></call-macro></action>
+</rule>
+
+<rule comment="Temporal malas que + verbal clause → tan bon punt;word-by-word analysis">
+  <pattern>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action>
+    <call-macro n="malas_que_out_conjunction">
+      <with-param pos="1"/>
+      <with-param pos="2"/>
+    </call-macro>
+    <call-macro n="malas_que_out_prefix">
+      <with-param pos="3"/>
+    </call-macro>
+    <out>
+      <b pos="3"/>
+    </out>
+    <call-macro n="malas_que_out_prefix">
+      <with-param pos="4"/>
+    </call-macro>
+    <out>
+      <b pos="4"/>
+    </out>
+    <call-macro n="malas_que_out_prefix">
+      <with-param pos="5"/>
+    </call-macro>
+    <out>
+      <b pos="5"/>
+    </out>
+    <call-macro n="malas_que_out_prefix">
+      <with-param pos="6"/>
+    </call-macro>
+    <out>
+      <b pos="6"/>
+    </out>
+    <call-macro n="f_pretind1">
+      <with-param pos="7"/>
+    </call-macro>
+  </action>
+</rule>
+
+<rule comment="Temporal malas que after a noun without adjective agreement">
+  <pattern>
+    <pattern-item n="malas_que_nonagree_noun"/>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_prefix"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action><call-macro n="f_concord1">
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+            <lu>
+              <clip pos="1" side="tl" part="lemh"/>
+              <clip pos="1" side="tl" part="tags"/>
+              <clip pos="1" side="tl" part="lemq"/>
+            </lu>
+        </out>
+      <out><b pos="1"/></out><call-macro n="malas_que_out_conjunction"><with-param pos="2"/><with-param pos="3"/></call-macro><call-macro n="malas_que_out_prefix"><with-param pos="4"/></call-macro><out><b pos="4"/></out><call-macro n="malas_que_out_prefix"><with-param pos="5"/></call-macro><out><b pos="5"/></out><call-macro n="malas_que_out_prefix"><with-param pos="6"/></call-macro><out><b pos="6"/></out><call-macro n="malas_que_out_prefix"><with-param pos="7"/></call-macro><out><b pos="7"/></out><call-macro n="f_pretind1"><with-param pos="8"/></call-macro></action>
+</rule>
+
+<rule comment="Temporal malas que with an overt short nominal subject → tan bon punt">
+  <pattern>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="det"/>
+    <pattern-item n="nom"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action><call-macro n="malas_que_out_conjunction"><with-param pos="1"/><with-param pos="2"/></call-macro><call-macro n="f_concord2">
+	  <with-param pos="4"/>
+	  <with-param pos="3"/>
+	</call-macro>     
+	<out>     
+	  <lu>
+	    <clip pos="3" side="tl" part="whole"/>
+	  </lu>
+	  <b pos="3"/> 
+	  <lu>
+	    <clip pos="4" side="tl" part="lemh"/>
+	    <clip pos="4" side="tl" part="a_nom"/>
+	    <clip pos="4" side="tl" part="gen"/>
+	    <clip pos="4" side="tl" part="nbr"/>
+	    <clip pos="4" side="tl" part="lemq"/> 
+	  </lu>  
+	</out>
+      <out><b pos="4"/></out><call-macro n="f_pretind1"><with-param pos="5"/></call-macro></action>
+</rule>
+
+<rule comment="Temporal malas que with an overt short nominal subject → tan bon punt">
+  <pattern>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="nom"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action><call-macro n="malas_que_out_conjunction"><with-param pos="1"/><with-param pos="2"/></call-macro><call-macro n="f_concord1">
+          <with-param pos="3"/>
+        </call-macro>
+        <out>
+            <lu>
+              <clip pos="3" side="tl" part="lemh"/>
+              <clip pos="3" side="tl" part="tags"/>
+              <clip pos="3" side="tl" part="lemq"/>
+            </lu>
+        </out>
+      <out><b pos="3"/></out><call-macro n="f_pretind1"><with-param pos="4"/></call-macro></action>
+</rule>
+
+<rule comment="Temporal malas que with an overt short nominal subject → tan bon punt">
+  <pattern>
+    <pattern-item n="malas_que_adj"/>
+    <pattern-item n="malas_que_que"/>
+    <pattern-item n="malas_que_np"/>
+    <pattern-item n="malas_que_finite"/>
+  </pattern>
+  <action>
+    <call-macro n="malas_que_out_conjunction">
+      <with-param pos="1"/>
+      <with-param pos="2"/>
+    </call-macro>
+    <out>
+      <lu>
+        <clip pos="3" side="tl" part="whole"/>
+      </lu>
+      <b pos="3"/>
+    </out>
+    <call-macro n="f_pretind1">
+      <with-param pos="4"/>
+    </call-macro>
+  </action>
+</rule>
+
+
+    <rule comment="Reflexive adubir-se a + infinitive:aconseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="1"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+              <lu>
+                <clip pos="4" side="tl" part="lemh"/>
+                <clip pos="4" side="tl" part="a_verb"/>
+                <clip pos="4" side="tl" part="temps"/>
+                <clip pos="4" side="tl" part="persona"/>
+                <clip pos="4" side="tl" part="gen"/>
+                <clip pos="4" side="tl" part="nbr"/>
+                <clip pos="4" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="2"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+              <lu>
+                <clip pos="4" side="tl" part="lemh"/>
+                <clip pos="4" side="tl" part="a_verb"/>
+                <clip pos="4" side="tl" part="temps"/>
+                <clip pos="4" side="tl" part="persona"/>
+                <clip pos="4" side="tl" part="gen"/>
+                <clip pos="4" side="tl" part="nbr"/>
+                <clip pos="4" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:aconseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="2"/>
+          <lu>
+            <clip pos="4" side="tl" part="lemh"/>
+            <clip pos="4" side="tl" part="a_verb"/>
+            <clip pos="4" side="tl" part="temps"/>
+            <clip pos="4" side="tl" part="persona"/>
+            <clip pos="4" side="tl" part="gen"/>
+            <clip pos="4" side="tl" part="nbr"/>
+            <clip pos="4" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:aconseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="1"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc2">
+              <with-param pos="4"/>
+              <with-param pos="5"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="2"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc2">
+              <with-param pos="4"/>
+              <with-param pos="5"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:aconseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_adubir_inf_enc2">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:aconseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="1"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc3">
+              <with-param pos="4"/>
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="2"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc3">
+              <with-param pos="4"/>
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:aconseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_adubir_inf_enc3">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+          <with-param pos="6"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:aconseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="2" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+              <lu>
+                <clip pos="5" side="tl" part="lemh"/>
+                <clip pos="5" side="tl" part="a_verb"/>
+                <clip pos="5" side="tl" part="temps"/>
+                <clip pos="5" side="tl" part="persona"/>
+                <clip pos="5" side="tl" part="gen"/>
+                <clip pos="5" side="tl" part="nbr"/>
+                <clip pos="5" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+              <lu>
+                <clip pos="5" side="tl" part="lemh"/>
+                <clip pos="5" side="tl" part="a_verb"/>
+                <clip pos="5" side="tl" part="temps"/>
+                <clip pos="5" side="tl" part="persona"/>
+                <clip pos="5" side="tl" part="gen"/>
+                <clip pos="5" side="tl" part="nbr"/>
+                <clip pos="5" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:aconseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="2" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc2">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc2">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:aconseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <get-case-from pos="1">
+                  <clip pos="2" side="tl" part="lemh"/>
+                </get-case-from>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc3">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+              <with-param pos="7"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <let>
+              <clip pos="3" side="tl" part="gen"/>
+              <lit-tag v="m"/>
+            </let>
+            <let>
+              <clip pos="3" side="tl" part="nbr"/>
+              <lit-tag v="sg"/>
+            </let>
+            <out>
+              <lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="a_verb"/>
+                <clip pos="2" side="tl" part="temps"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+                <clip pos="2" side="tl" part="lemq"/>
+              </lu>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc3">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+              <with-param pos="7"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:aconseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="1"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+              <lu>
+                <clip pos="5" side="tl" part="lemh"/>
+                <clip pos="5" side="tl" part="a_verb"/>
+                <clip pos="5" side="tl" part="temps"/>
+                <clip pos="5" side="tl" part="persona"/>
+                <clip pos="5" side="tl" part="gen"/>
+                <clip pos="5" side="tl" part="nbr"/>
+                <clip pos="5" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="2"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+              <lu>
+                <clip pos="5" side="tl" part="lemh"/>
+                <clip pos="5" side="tl" part="a_verb"/>
+                <clip pos="5" side="tl" part="temps"/>
+                <clip pos="5" side="tl" part="persona"/>
+                <clip pos="5" side="tl" part="gen"/>
+                <clip pos="5" side="tl" part="nbr"/>
+                <clip pos="5" side="tl" part="lemq"/>
+              </lu>
+            </out>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:aconseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_head">
+          <with-param pos="2"/>
+          <with-param pos="2"/>
+        </call-macro>
+        <out>
+          <b pos="3"/>
+          <lu>
+            <clip pos="5" side="tl" part="lemh"/>
+            <clip pos="5" side="tl" part="a_verb"/>
+            <clip pos="5" side="tl" part="temps"/>
+            <clip pos="5" side="tl" part="persona"/>
+            <clip pos="5" side="tl" part="gen"/>
+            <clip pos="5" side="tl" part="nbr"/>
+            <clip pos="5" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:aconseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="1"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc2">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="2"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc2">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:aconseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_head">
+          <with-param pos="2"/>
+          <with-param pos="2"/>
+        </call-macro>
+        <out>
+          <b pos="3"/>
+        </out>
+        <call-macro n="f_adubir_inf_enc2">
+          <with-param pos="5"/>
+          <with-param pos="6"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="Reflexive adubir-se a + infinitive:aconseguir;retain non-reflexive objects">
+      <pattern>
+        <pattern-item n="prnproref"/>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal>
+                  <clip pos="1" side="sl" part="persona"/>
+                  <clip pos="2" side="sl" part="persona"/>
+                </equal>
+                <or>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <clip pos="2" side="sl" part="nbr"/>
+                  </equal>
+                  <equal>
+                    <clip pos="1" side="sl" part="nbr"/>
+                    <lit-tag v="sp"/>
+                  </equal>
+                </or>
+              </and>
+            </test>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="1"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc3">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+              <with-param pos="7"/>
+            </call-macro>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b pos="1"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="2"/>
+              <with-param pos="2"/>
+            </call-macro>
+            <out>
+              <b pos="2"/>
+            </out>
+            <call-macro n="f_adubir_head">
+              <with-param pos="3"/>
+              <with-param pos="3"/>
+            </call-macro>
+            <out>
+              <b pos="3"/>
+            </out>
+            <call-macro n="f_adubir_inf_enc3">
+              <with-param pos="5"/>
+              <with-param pos="6"/>
+              <with-param pos="7"/>
+            </call-macro>
+          </otherwise>
+        </choose>
+      </action>
+    </rule>
+    <rule comment="Infinitival adubir-se a:aconseguir without reflexive enclitic">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="adubir_refenc_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_head">
+          <with-param pos="2"/>
+          <with-param pos="2"/>
+        </call-macro>
+        <out>
+          <b pos="3"/>
+        </out>
+        <call-macro n="f_adubir_inf_enc3">
+          <with-param pos="5"/>
+          <with-param pos="6"/>
+          <with-param pos="7"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:aconseguir + infinitive">
+      <pattern>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="1"/>
+          <lu>
+            <clip pos="3" side="tl" part="lemh"/>
+            <clip pos="3" side="tl" part="a_verb"/>
+            <clip pos="3" side="tl" part="temps"/>
+            <clip pos="3" side="tl" part="persona"/>
+            <clip pos="3" side="tl" part="gen"/>
+            <clip pos="3" side="tl" part="nbr"/>
+            <clip pos="3" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:aconseguir + infinitive">
+      <pattern>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_inf_enc2">
+          <with-param pos="3"/>
+          <with-param pos="4"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:aconseguir + infinitive">
+      <pattern>
+        <pattern-item n="adubir_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_inf_enc3">
+          <with-param pos="3"/>
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:aconseguir + infinitive">
+      <pattern>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <let>
+          <clip pos="2" side="tl" part="gen"/>
+          <lit-tag v="m"/>
+        </let>
+        <let>
+          <clip pos="2" side="tl" part="nbr"/>
+          <lit-tag v="sg"/>
+        </let>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_head">
+          <with-param pos="2"/>
+          <with-param pos="2"/>
+        </call-macro>
+        <out>
+          <b pos="2"/>
+          <lu>
+            <clip pos="4" side="tl" part="lemh"/>
+            <clip pos="4" side="tl" part="a_verb"/>
+            <clip pos="4" side="tl" part="temps"/>
+            <clip pos="4" side="tl" part="persona"/>
+            <clip pos="4" side="tl" part="gen"/>
+            <clip pos="4" side="tl" part="nbr"/>
+            <clip pos="4" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:aconseguir + infinitive">
+      <pattern>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <let>
+          <clip pos="2" side="tl" part="gen"/>
+          <lit-tag v="m"/>
+        </let>
+        <let>
+          <clip pos="2" side="tl" part="nbr"/>
+          <lit-tag v="sg"/>
+        </let>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_head">
+          <with-param pos="2"/>
+          <with-param pos="2"/>
+        </call-macro>
+        <out>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_adubir_inf_enc2">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:aconseguir + infinitive">
+      <pattern>
+        <pattern-item n="haber"/>
+        <pattern-item n="adubir_pp_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <let>
+          <clip pos="2" side="tl" part="gen"/>
+          <lit-tag v="m"/>
+        </let>
+        <let>
+          <clip pos="2" side="tl" part="nbr"/>
+          <lit-tag v="sg"/>
+        </let>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="lemh"/>
+            <clip pos="1" side="tl" part="a_verb"/>
+            <clip pos="1" side="tl" part="temps"/>
+            <clip pos="1" side="tl" part="persona"/>
+            <clip pos="1" side="tl" part="gen"/>
+            <clip pos="1" side="tl" part="nbr"/>
+            <clip pos="1" side="tl" part="lemq"/>
+          </lu>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_head">
+          <with-param pos="2"/>
+          <with-param pos="2"/>
+        </call-macro>
+        <out>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_adubir_inf_enc3">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+          <with-param pos="6"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:aconseguir + infinitive">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_head">
+          <with-param pos="2"/>
+          <with-param pos="2"/>
+        </call-macro>
+        <out>
+          <b pos="2"/>
+          <lu>
+            <clip pos="4" side="tl" part="lemh"/>
+            <clip pos="4" side="tl" part="a_verb"/>
+            <clip pos="4" side="tl" part="temps"/>
+            <clip pos="4" side="tl" part="persona"/>
+            <clip pos="4" side="tl" part="gen"/>
+            <clip pos="4" side="tl" part="nbr"/>
+            <clip pos="4" side="tl" part="lemq"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:aconseguir + infinitive">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_head">
+          <with-param pos="2"/>
+          <with-param pos="2"/>
+        </call-macro>
+        <out>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_adubir_inf_enc2">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+        </call-macro>
+      </action>
+    </rule>
+    <rule comment="adubir a + infinitive:aconseguir + infinitive">
+      <pattern>
+        <pattern-item n="ir"/>
+        <pattern-item n="adubir_inf_ctx"/>
+        <pattern-item n="a"/>
+        <pattern-item n="inf"/>
+        <pattern-item n="prnenc"/>
+        <pattern-item n="prnenc"/>
+      </pattern>
+      <action>
+        <call-macro n="f_adubir_head">
+          <with-param pos="1"/>
+          <with-param pos="1"/>
+        </call-macro>
+        <out>
+          <b pos="1"/>
+        </out>
+        <call-macro n="f_adubir_head">
+          <with-param pos="2"/>
+          <with-param pos="2"/>
+        </call-macro>
+        <out>
+          <b pos="2"/>
+        </out>
+        <call-macro n="f_adubir_inf_enc3">
+          <with-param pos="4"/>
+          <with-param pos="5"/>
+          <with-param pos="6"/>
+        </call-macro>
+      </action>
+    </rule>
+
 
     <rule comment="REGLA: ADJ">
       <pattern>

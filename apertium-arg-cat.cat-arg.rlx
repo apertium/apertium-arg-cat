@@ -1,0 +1,5 @@
+# CAT→ARG choices supplement the shared Catalan grammar without modifying it.
+# Leave the lexicalized/ambiguous nominal expression ser humà to the base grammar and tagger.
+BEFORE-SECTIONS
+SELECT:cat_arg_ser_inf_initial ("ser" vbser inf) IF (0 ("ser" vbser inf)) (-1 BOS) (1 A OR PP) (NOT 1 ("humà"i adj m sg)) ;
+SELECT:cat_arg_ser_inf_after_per ("ser" vbser inf) IF (0 ("ser" vbser inf)) (-1 ("per" pr)) (1 A OR PP) (NOT 1 ("humà"i adj m sg)) ;
