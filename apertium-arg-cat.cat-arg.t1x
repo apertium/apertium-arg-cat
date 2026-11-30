@@ -56,6 +56,7 @@
     <!-- masculine saint title before a personal name only. -->
     <def-cat n="saint_title_m_sg"><cat-item lemma="sant" tags="adj.m.sg"/><cat-item lemma="sant" tags="n.m.sg"/></def-cat>
     <def-cat n="saint_person"><cat-item tags="np.ant"/><cat-item tags="np.ant.*"/></def-cat>
+<def-cat n="past_fallback"><cat-item tags="vblex.ifi.*"/><cat-item tags="vbser.ifi.*"/><cat-item tags="vbmod.ifi.*"/><cat-item tags="vbhaver.ifi.*"/><cat-item tags="vaux.ifi.*"/></def-cat>
 </section-def-cats>
 
   <section-def-attrs>
@@ -119,6 +120,12 @@
 
 
   <def-attr n="a_ar_sup"><attr-item tags="adj.sup"/></def-attr>
+
+    <!-- Internal generation preference; source tense remains unchanged. -->
+    <def-attr n="a_past_person"><attr-item tags="p1"/><attr-item tags="p2"/><attr-item tags="p3"/></def-attr>
+    <def-attr n="a_past_number"><attr-item tags="sg"/><attr-item tags="pl"/></def-attr>
+    <def-attr n="a_past_time"><attr-item tags="ifi_periphrastic"/></def-attr>
+    <def-attr n="a_past_verb"><attr-item tags="vblex"/><attr-item tags="vbser"/><attr-item tags="vbmod"/><attr-item tags="vbhaver"/><attr-item tags="vaux"/></def-attr>
 </section-def-attrs>
 
   <section-def-vars>
@@ -3457,13 +3464,11 @@
 	<pattern-item n="verb"/>
       </pattern>
       <action>
-	<out>  
-	  <lu>
+	<choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="1" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu>
 	    <clip pos="1" side="tl" part="lemh"/>
 	    <clip pos="1" side="tl" part="tags"/>
 	    <clip pos="1" side="tl" part="lemq"/>
-	  </lu>
-	</out>
+	  </lu></out></otherwise></choose>
       </action>
     </rule>
 
@@ -3473,8 +3478,13 @@
 	<pattern-item n="prnenc"/>
       </pattern>
       <action>
-          <out>
-            <mlu>
+          <choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><mlu>
+              <lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/></lu><lu>
+                <clip pos="2" side="tl" part="lem"/>
+                <clip pos="2" side="tl" part="tags"/>
+                <clip pos="1" side="tl" part="lemq"/>
+              </lu>
+            </mlu></out></when><otherwise><out><mlu>
               <lu>
                 <clip pos="1" side="tl" part="lemh"/>
                 <clip pos="1" side="tl" part="tags"/>
@@ -3484,8 +3494,7 @@
                 <clip pos="2" side="tl" part="tags"/>
                 <clip pos="1" side="tl" part="lemq"/>
               </lu>
-            </mlu>
-          </out>
+            </mlu></out></otherwise></choose>
       </action>
     </rule>
 
@@ -3497,8 +3506,17 @@
 	<pattern-item n="prnenc"/>
       </pattern>
       <action>
-          <out>
-            <mlu>
+          <choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><mlu>
+              <lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/></lu><lu>
+                <clip pos="2" side="tl" part="lemh"/>
+                <clip pos="2" side="tl" part="tags"/>
+              </lu>
+              <lu>
+                <clip pos="3" side="tl" part="lem"/>
+                <clip pos="3" side="tl" part="tags"/>
+                <clip pos="1" side="tl" part="lemq"/>
+              </lu>
+            </mlu></out></when><otherwise><out><mlu>
               <lu>
                 <clip pos="1" side="tl" part="lemh"/>
                 <clip pos="1" side="tl" part="tags"/>
@@ -3512,8 +3530,7 @@
                 <clip pos="3" side="tl" part="tags"/>
                 <clip pos="1" side="tl" part="lemq"/>
               </lu>
-            </mlu>
-          </out>
+            </mlu></out></otherwise></choose>
       </action>
     </rule>
 
@@ -3537,6 +3554,7 @@
     </rule>
     
     
-  </section-rules>
+  <rule><pattern><pattern-item n="past_fallback"/></pattern><action><choose><when><test><equal><clip pos="1" side="tl" part="a_past_time"/><lit-tag v="ifi_periphrastic"/></equal></test><out><lu><get-case-from pos="1"><lit v="ir"/></get-case-from><lit-tag v="vaux"/><clip pos="1" side="tl" part="a_past_person"/><clip pos="1" side="tl" part="a_past_number"/></lu><b/></out><choose><when><test><equal><case-of pos="1" side="tl" part="lemh"/><lit v="Aa"/></equal></test><modify-case><clip pos="1" side="tl" part="lemh"/><lit v="aa"/></modify-case></when></choose><out><lu><clip pos="1" side="tl" part="lemh"/><clip pos="1" side="tl" part="a_past_verb"/><lit-tag v="inf"/><clip pos="1" side="tl" part="lemq"/></lu></out></when><otherwise><out><lu><clip pos="1" side="tl" part="whole"/></lu></out></otherwise></choose></action></rule>
+</section-rules>
 
 </transfer>

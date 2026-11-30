@@ -248,6 +248,7 @@
       <program name="lrx-proc -m">
         <file name="cat-arg.autolex.bin"/>
       </program>
+      <program name="cg-proc"><file name="cat-arg.pastprefs.rlx.bin"/></program>
       <program name="apertium-transfer -b">
         <file name="apertium-arg-cat.cat-arg.t1x"/>
         <file name="cat-arg.t1x.bin"/>
@@ -282,6 +283,7 @@
       <program name="lt-proc -b">
         <file name="cat-arg.autobil.bin"/>
       </program>
+      <program name="cg-proc"><file name="cat-arg.pastprefs.rlx.bin"/></program>
       <program name="apertium-transfer -b">
         <file name="apertium-arg-cat.cat-arg.t1x"/>
         <file name="cat-arg.t1x.bin"/>
@@ -397,6 +399,7 @@
       <program name="lt-proc -b">
         <file name="cat-arg.autobil.bin"/>
       </program>
+      <program name="cg-proc"><file name="cat-arg.pastprefs.rlx.bin"/></program>
       <program name="apertium-transfer -b -t">
         <file name="apertium-arg-cat.cat-arg.t1x"/>
         <file name="cat-arg.t1x.bin"/>

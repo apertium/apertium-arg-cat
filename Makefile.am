@@ -50,6 +50,7 @@ TARGETS_COMMON =		\
 	$(PREFIX2).autolex.bin	\
 	$(PREFIX2).autogen.bin	\
 	$(PREFIX2).prefs.rlx.bin	\
+	$(PREFIX2).pastprefs.rlx.bin	\
 	$(PREFIX2).autopgen.bin	\
 	$(PREFIX2).t1x.bin	\
  	prefs/$(PREFIX1).xml	\
@@ -203,6 +204,9 @@ $(PREFIX1).prefs.rlx.bin: $(AP_SRC2)/$(LANG2).prefs.rlx.bin
 	cp $< $@
 
 $(PREFIX2).prefs.rlx.bin: $(AP_SRC1)/$(LANG1).prefs.rlx.bin
+	cp $< $@
+
+$(PREFIX2).pastprefs.rlx.bin: $(AP_SRC1)/$(LANG1).pastprefs.rlx.bin
 	cp $< $@
 
 
