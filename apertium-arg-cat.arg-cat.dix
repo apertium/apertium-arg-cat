@@ -14316,6 +14316,8 @@
 <e>       <p><l>trompeta<s n="n"/><s n="f"/></l>       <r>trompeta<s n="n"/><s n="f"/></r></p></e>
 <e>       <p><l>trompetista<s n="n"/><s n="mf"/></l>   <r>trompetista<s n="n"/><s n="mf"/></r></p></e>
 <e>       <p><l>tronada<s n="n"/><s n="f"/></l>        <r>tempesta<s n="n"/><s n="f"/></r></p></e>
+<e r="RL"><p><l>tronada<s n="n"/><s n="f"/></l><r>tronada<s n="n"/><s n="f"/></r></p></e>
+<e r="LR"><p><l>tempesta<s n="n"/><s n="f"/></l><r>tempesta<s n="n"/><s n="f"/></r></p></e>
 <e>       <p><l>tropa<s n="n"/><s n="f"/></l>          <r>tropa<s n="n"/><s n="f"/></r></p></e>
 <e>       <p><l>troz<s n="n"/><s n="m"/></l>           <r>bocí<s n="n"/><s n="m"/></r></p></e>
 <e>       <p><l>troz<s n="n"/><s n="m"/></l>           <r>tros<s n="n"/><s n="m"/></r></p></e>
