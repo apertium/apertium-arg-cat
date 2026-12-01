@@ -1,5 +1,4 @@
-echo "==Aragonese->Catalan==========================";
-bash inconsistency.sh arg-cat ../../../apertium-arg/apertium-arg.arg.dix > arg-cat.testvoc; bash inconsistency-summary.sh arg-cat.testvoc arg-cat 
-echo ""
-echo "==Catalan->Aragonese===========================";
-bash inconsistency.sh cat-arg ../../../apertium-cat/apertium-cat.cat.metadix > cat-arg.testvoc; bash inconsistency-summary.sh cat-arg.testvoc cat-arg
+#!/usr/bin/env bash
+set -euo pipefail
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "$SCRIPT_DIR/testvoc.py" --pair arg-cat "$@"

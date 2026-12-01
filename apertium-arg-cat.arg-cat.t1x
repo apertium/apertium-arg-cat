@@ -253,6 +253,7 @@
       <attr-item tags="adj.ord"/>
       <attr-item tags="adj"/>
       <attr-item tags="vblex.pp"/>
+      <attr-item tags="vblex.pp.sup"/>
       <attr-item tags="vblex.v2.pp"/>
     </def-attr>
 
@@ -333,11 +334,17 @@
     <def-var n="temp"/>
 
   <def-var n="sup_positive_gen"/>
+  <def-var n="sup_positive_pos"/>
 <def-var n="malas_que_text_head"/><def-var n="malas_que_text_tail"/>
 </section-def-vars>
 
   <section-def-lists>
     <def-list n="sup_analytic">
+<list-item v="arreglar&lt;vblex&gt;&lt;pp&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
+<list-item v="arreglar&lt;vblex&gt;&lt;pp&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
+<list-item v="arreglar&lt;vblex&gt;&lt;pp&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
+<list-item v="arreglar&lt;vblex&gt;&lt;pp&gt;&lt;sup&gt;&lt;m&gt;&lt;sg&gt;"/>
+
 <list-item v="babau&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;pl&gt;"/>
 <list-item v="babau&lt;adj&gt;&lt;sup&gt;&lt;f&gt;&lt;sg&gt;"/>
 <list-item v="babau&lt;adj&gt;&lt;sup&gt;&lt;m&gt;&lt;pl&gt;"/>
@@ -2503,16 +2510,40 @@
         <when>
           <test>
             <and>
-              <equal>
-                <clip pos="1" side="tl" part="a_adjec"/>
-                <lit-tag v="adj.sup"/>
-              </equal>
+              <or>
+                <equal>
+                  <clip pos="1" side="tl" part="a_adjec"/>
+                  <lit-tag v="adj.sup"/>
+                </equal>
+                <equal>
+                  <clip pos="1" side="tl" part="a_adjec"/>
+                  <lit-tag v="vblex.pp.sup"/>
+                </equal>
+              </or>
               <in caseless="yes">
                 <clip pos="1" side="tl" part="whole"/>
                 <list n="sup_analytic"/>
               </in>
             </and>
           </test>
+          <let>
+            <var n="sup_positive_pos"/>
+            <lit-tag v="adj"/>
+          </let>
+          <choose>
+            <when>
+              <test>
+                <equal>
+                  <clip pos="1" side="tl" part="a_adjec"/>
+                  <lit-tag v="vblex.pp.sup"/>
+                </equal>
+              </test>
+              <let>
+                <var n="sup_positive_pos"/>
+                <lit-tag v="vblex.pp"/>
+              </let>
+            </when>
+          </choose>
           <let>
             <var n="sup_positive_gen"/>
             <clip pos="1" side="tl" part="gen"/>
@@ -2555,7 +2586,7 @@
             <b/>
             <lu>
               <clip pos="1" side="tl" part="lemh"/>
-              <lit-tag v="adj"/>
+              <var n="sup_positive_pos"/>
               <var n="sup_positive_gen"/>
               <clip pos="1" side="tl" part="nbr"/>
               <clip pos="1" side="tl" part="lemq"/>

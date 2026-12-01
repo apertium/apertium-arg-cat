@@ -1,27 +1,29 @@
-Thu May  4 09:36:40 PM UTC 2023
-===============================================
+Testvoc with lt-trim — cat-arg — 2026-12-01
+Status: PASS — Testvoc OK
+Unique lexical readings accepted by the trimmed source analyser.
+Default preferences; complete lexical pipeline from pretransfer.
+No bilingual-unknown rows filtered out.
+
 POS	Total	Clean	With @	With #	Clean %
-vblex	129089		0	0	
-adj	14691		0	0	
-n	12576		0	0	
-np	7460		0	30	
-adv	3606		0	0	
-det	1341		0	0	
-pr	380		0	0	
-vbmod	323		0	0	
-vbser	286		0	0	
-prn	179		0	0	
-num	179		0	0	
-cnjadv	75		0	0	
-vbhaver	60		0	0	
-preadv	10		0	0	
-cnjcoo	10		0	0	
-rel	8		0	0	
-predet	5		0	0	
-cnjsub	4		0	0	
-vaux	0		0	0	
-ij	0		0	0	
-guio	0		0	0	
-cm	0		0	0	
-abbr	0		0	0	
-===============================================
+vblex	93464	93464	0	0	100.000000
+adj	14804	14804	0	0	100.000000
+n	13221	13221	0	0	100.000000
+np	7408	7408	0	0	100.000000
+adv	3506	3506	0	0	100.000000
+pr	2452	2452	0	0	100.000000
+vbmod	212	212	0	0	100.000000
+prn	165	165	0	0	100.000000
+num	153	153	0	0	100.000000
+vbhaver	144	144	0	0	100.000000
+vbser	100	100	0	0	100.000000
+det	97	97	0	0	100.000000
+cnjadv	74	74	0	0	100.000000
+preadv	10	10	0	0	100.000000
+cnjcoo	8	8	0	0	100.000000
+rel	8	8	0	0	100.000000
+predet	5	5	0	0	100.000000
+cnjsub	2	2	0	0	100.000000
+TOTAL	135833	135833	0	0	100.000000
+
+PASS requires zero @ and zero #.
+Scope excludes enclitic combinations, regex-only entries and optional-preference matrix.
