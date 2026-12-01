@@ -24246,9 +24246,13 @@
 <e>       <re>[\(\[]</re><p><l><s n="lpar"/></l>       <r><s n="lpar"/></r></p></e>
 <e>       <re>[¿¡]</re><p><l><s n="lquest"/></l>       <r><s n="lquest"/></r></p></e>
 
+<e><p><l>diccionario<s n="n"/></l><r>diccionari<s n="n"/></r></p></e>
+<e><p><l>escrutinio<s n="n"/></l><r>escrutini<s n="n"/></r></p></e>
+
 <!-- SECTION: Determiners -->
 
 <e>       <p><l>tot<s n="predet"/></l>                 <r>tot<s n="predet"/></r></p></e>
+<e><p><l>o<b/>cual<s n="rel"/></l><r>el<b/>qual<s n="rel"/></r></p></e>
 <e>       <p><l>cuan<s n="rel"/></l>            <r>quan<s n="rel"/></r></p></e>
 <e r="LR"><p><l>a<b/>lo<b/>que<s n="rel"/></l>                 <r>quan<s n="rel"/></r></p></e>
 <e>       <p><l>cuanto<s n="rel"/></l>            <r>quant<s n="rel"/></r></p></e>
