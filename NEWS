@@ -1,3 +1,17 @@
+1st December 2026
+* Release 0.4.0
+  * Expanded reviewed bilingual vocabulary and directional preferences. Improved
+    contextual lexical selection, pair-local disambiguation and transfer, including
+    bien/ben, adubir constructions, malas que, proper names and non-finite verbs.
+    Superlatives use molt/muit plus an adjective when an appropriate synthetic
+    form cannot be generated.
+  * Dictionary: 24826 active XML section entries, 6966 proper-name entries; 6 disabled entries excluded.
+  * Nine optional Aragonese generation preferences; defaults preserved.
+  * Testvoc OK in both directions with trimmed dictionaries: 141181 ARG->CAT
+    and 135833 CAT->ARG readings, zero @/# (finite test; excludes enclitics).
+  * README documents current corpus coverage, methodology and limitations plus
+    FLORES dev/devtest scores.
+
 May 5, 2023
 * Release 0.3.0
   * Change in generated Orthography - Adapted to the official orthograpy of the Academia Aragonesa de la Lengua (https://www.academiaaragonesadelalengua.org/sites/default/files/ficheros-pdf/Ortograf%C3%ADa%20de%20l%27aragon%C3%A9s_web_an.pdf)
